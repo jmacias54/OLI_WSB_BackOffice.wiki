@@ -19,6 +19,8 @@ Response :
 
 
 
+
+
 [ get_list_items_tipo_nota]
 
 POST:
@@ -74,6 +76,9 @@ Response :
 ]
 
 ```
+
+
+
 
 
 
